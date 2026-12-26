@@ -1,0 +1,117 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Studio AC by Anne Campos | Salão de beleza em Mogi Guaçu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css"><style>
+:root{--noite:#17100c;--bronze:#2a1b13;--vinho:#5b1428;--vinho2:#7a1d36;--champ:#dcc08c;--champ-e:#7a5a22;--areia:#f4ede3;--tx:#241912}
+*{box-sizing:border-box;margin:0}html,body{overflow-x:clip}html{scroll-behavior:smooth}
+body{font-family:'Instrument Sans',sans-serif;color:var(--tx);background:var(--areia);line-height:1.55;font-size:17px;padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Old Standard TT',serif;font-weight:700;line-height:1.05;letter-spacing:-.01em}
+.w{width:min(1120px,100% - 40px);margin:0 auto}
+section{padding:72px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;background:var(--champ);color:var(--noite);font-weight:700;text-decoration:none;border-radius:2px;border:1px solid var(--champ)}
+.btn.line{background:transparent;color:var(--champ)}.btn.sm{min-height:44px;padding:0 18px;font-size:15px;background:var(--vinho);color:#fff;border-color:var(--vinho)}
+.eye{font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--champ-e);margin-bottom:14px}
+.dark .eye{color:var(--champ)}
+.luz{display:flex;justify-content:space-between;padding:10px 6px;background:#0d0806}
+.luz i{width:11px;height:11px;border-radius:50%;background:#ffe9b0;box-shadow:0 0 10px 3px rgba(255,214,130,.7);animation:pisca 3.2s ease-in-out infinite}
+.luz i:nth-child(odd){animation-delay:.6s}
+@keyframes pisca{50%{opacity:.55}}
+@media(prefers-reduced-motion:reduce){.luz i{animation:none}}
+nav{background:#0d0806;color:var(--champ);padding:14px 0}nav .w{display:flex;justify-content:space-between;align-items:center;gap:12px}
+nav b{font-family:'Old Standard TT',serif;font-size:20px;letter-spacing:.04em}nav a.btn{min-height:40px;padding:0 16px;font-size:14px}
+.hero{background:var(--noite);color:#f6ecd9;padding:0;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+.hero .tx{padding:48px 0 56px}
+.hero h1{font-size:clamp(44px,12vw,92px);color:#fff}.hero h1 em{color:var(--champ);font-weight:400}
+.hero p{margin:22px 0 28px;max-width:460px;color:#e3d3b8}
+.hero .bt{display:flex;gap:12px;flex-wrap:wrap}
+.hero .ph{order:-1;margin:0 -20px;height:420px;overflow:hidden;position:relative}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:40% 30%}
+.hero .ph::after{content:"";position:absolute;inset:auto 0 0;height:90px;background:linear-gradient(transparent,var(--noite))}
+.faixa{background:var(--champ);color:var(--noite);padding:20px 0;text-align:center;font-family:'Old Standard TT',serif;font-size:clamp(20px,4vw,28px)}
+.faixa b{font-size:1.5em}
+h2{font-size:clamp(34px,8vw,58px);margin-bottom:34px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:#fff;border:1px solid #e3d6c0;display:flex;flex-direction:column;min-width:0}
+.card .pic{aspect-ratio:3/4}.card img{width:100%;height:100%;object-fit:cover}
+.card .ct{padding:16px 16px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:22px;color:var(--vinho)}.card p{font-size:15px;color:#52443a;flex:1}
+.card:last-child:nth-child(odd){grid-column:1/-1;flex-direction:row}.card:last-child:nth-child(odd) .pic{width:50%;aspect-ratio:auto;flex:none}
+.dark{background:var(--bronze);color:#f3e7d1}
+.casa{background:var(--vinho);color:#fbeee8}
+.casa .duo{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+.casa .pic{aspect-ratio:4/3;overflow:hidden}.casa .pic img{width:100%;height:100%;object-fit:cover}
+.casa p.big{font-family:'Old Standard TT',serif;font-style:italic;font-size:clamp(26px,6vw,40px);line-height:1.2;margin:30px 0 0;max-width:760px}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.g{aspect-ratio:1;overflow:hidden}.g img{width:100%;height:100%;object-fit:cover}.g0,.g3{aspect-ratio:3/4;grid-row:span 1}
+.deps{display:grid;gap:16px}
+.dep{background:var(--noite);color:#f3e7d1;padding:26px 24px;border-left:4px solid var(--champ)}
+.dep p{font-family:'Old Standard TT',serif;font-size:19px;line-height:1.4;margin-bottom:14px;white-space:pre-line}
+.dep cite{font-style:normal;font-size:14px;color:var(--champ);letter-spacing:.05em}
+form{background:#fff;border:1px solid #e3d6c0;padding:26px 22px;display:grid;gap:16px}
+legend{font-family:'Old Standard TT',serif;font-size:24px;margin-bottom:12px;color:var(--vinho)}fieldset{border:0;padding:0;display:grid;gap:10px}
+form label:has(input[type=checkbox]){border:1px solid #d9c9ae;padding:10px 14px;display:flex;align-items:center}
+form label:has(input[type=checkbox]:checked){background:var(--vinho);color:#fff;border-color:var(--vinho)}
+form label:has(:focus-visible){outline:3px solid var(--champ-e);outline-offset:2px}
+form input[type=text]{border:1px solid #d9c9ae;padding:10px 14px;font:inherit;background:#fffdf9}
+form [data-msg]{font-size:15px;background:var(--areia);padding:12px;color:#52443a}
+.faq details{border-top:1px solid #d9c9ae}.faq details:last-child{border-bottom:1px solid #d9c9ae}
+.faq summary{font-family:'Old Standard TT',serif;font-size:21px;padding:14px 0}.faq details p{padding:0 0 18px;color:#52443a}
+.end{background:var(--noite);color:#f3e7d1}.end .cols{display:grid;gap:36px}
+.end .eye{color:var(--champ)}.end ul{list-style:none;padding:0}.end li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #3a2b20}.end li span{color:#cdbb9c}.end li b{font-weight:600;color:var(--champ)}
+.end address{font-style:normal;font-size:19px;margin-bottom:22px}
+footer{background:#0d0806;color:#a9967a;text-align:center;font-size:14px;padding:26px 20px 100px}
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:9;transform:translateY(170%);transition:transform .3s}.fixo.on{transform:none}.fixo .btn{width:100%;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+@media(min-width:900px){
+ .hero .w{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}.hero .ph{order:0;margin:0 calc(50% - 50vw) 0 0;height:min(720px,86vh)}.hero .tx{padding:60px 0}
+ .grid{grid-template-columns:repeat(3,minmax(0,1fr))}.card:last-child:nth-child(odd){grid-column:auto;flex-direction:column}.card:last-child:nth-child(odd) .pic{width:auto;aspect-ratio:3/4}
+ .casa .duo{grid-template-columns:repeat(2,minmax(0,1fr))}.gal{grid-template-columns:repeat(3,minmax(0,1fr))}.deps{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .end .cols{grid-template-columns:1fr 1fr}.fixo{display:none}
+ .pedido-wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:48px;align-items:start}}
+</style></head><body>
+<div class="luz" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<nav><div class="w"><b>Studio AC</b><a data-btn data-botao-topo class="btn" href="https://wa.me/5519998301586?text=Oi%2C%20Studio%20AC%21%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Marcar horário</a></div></nav>
+<header class="hero"><div class="w"><div class="tx">
+<p class="eye" data-abre="0" style="color:var(--champ);margin:0 0 14px">Salão de beleza · Mogi Guaçu</p>
+<h1 data-abre="1">Studio AC <em>by Anne Campos</em></h1>
+<p data-abre="2">Cabelo, Head Spa e massagem relaxante no Shopping Boulevard. Apaixone-se por si.</p>
+<div class="bt" data-abre="3" data-cta-topo><a data-btn class="btn" href="https://wa.me/5519998301586?text=Oi%2C%20Studio%20AC%21%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Marcar pelo WhatsApp</a><a data-btn class="btn line" href="#servicos">Ver serviços</a></div>
+</div><div class="ph" data-abre="4"><img src="img/f0.jpg" alt="Fachada do Studio AC no Shopping Boulevard"></div></div></header>
+<div class="faixa"><b>4,8</b> no Google · 344 avaliações</div>
+<section id="servicos"><div class="w"><p class="eye">O que a gente cuida</p><h2>Do cabelo ao relax</h2><div class="grid"><article class="card" data-entra="foto"><div class="pic"><img src="img/f4.jpg" style="object-position:50% 30%" alt="Head Spa" loading="lazy"></div><div class="ct"><h3>Head Spa</h3><p>Relaxe, renove e reequilibre: o ritual de lavagem com massagem no couro cabeludo.</p><a data-btn class="btn sm" href="https://wa.me/5519998301586?text=Oi%2C%20Studio%20AC%21%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20Head%20Spa." target="_blank" rel="noopener">Quero Head Spa</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/f2.jpg" style="object-position:50% 40%" alt="Tratamento capilar" loading="lazy"></div><div class="ct"><h3>Tratamento capilar</h3><p>Fios alinhados e com brilho, como no resultado que as clientes mostram.</p><a data-btn class="btn sm" href="https://wa.me/5519998301586?text=Oi%2C%20Studio%20AC%21%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20Tratamento%20capilar." target="_blank" rel="noopener">Quero Tratamento capilar</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/f5.jpg" style="object-position:50% 60%" alt="Massagem corporal" loading="lazy"></div><div class="ct"><h3>Massagem corporal</h3><p>Sala própria para a massagem relaxante, junto do tratamento capilar.</p><a data-btn class="btn sm" href="https://wa.me/5519998301586?text=Oi%2C%20Studio%20AC%21%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20Massagem%20corporal." target="_blank" rel="noopener">Quero Massagem corporal</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/f1.jpg" style="object-position:60% 70%" alt="Cabelo no espelho" loading="lazy"></div><div class="ct"><h3>Cabelo no espelho</h3><p>Do corte ao penteado, na cadeira vinho diante do espelho iluminado.</p><a data-btn class="btn sm" href="https://wa.me/5519998301586?text=Oi%2C%20Studio%20AC%21%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20Cabelo%20no%20espelho." target="_blank" rel="noopener">Quero Cabelo no espelho</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/g1.jpg" style="object-position:50% 85%" alt="Penteados" loading="lazy"></div><div class="ct"><h3>Penteados</h3><p>Penteado com cuidado e paciência, do jeito que você pediu.</p><a data-btn class="btn sm" href="https://wa.me/5519998301586?text=Oi%2C%20Studio%20AC%21%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20Penteados." target="_blank" rel="noopener">Quero Penteados</a></div></article></div></div></section>
+<section class="casa"><div class="w"><p class="eye" style="color:var(--champ)">O studio</p><h2>Luz quente, espelho aceso e cadeira vinho</h2>
+<div class="duo"><div class="pic" data-entra="foto"><div class="pic"><img src="img/f1.jpg" style="object-position:50% 40%" alt="Espaço do studio com espelho e a frase apaixone-se por si" loading="lazy"></div></div><div class="pic" data-entra="foto"><div class="pic"><img src="img/f3.jpg" style="object-position:50% 40%" alt="Letreiro iluminado do Head Spa" loading="lazy"></div></div></div>
+<p class="big" data-palavras>Apaixone-se por si. A frase está na parede do studio, em dourado, e é o que a gente quer que você leve daqui.</p></div></section>
+<section class="dark"><div class="w"><p class="eye">Head Spa</p><h2>Relaxe, renove, reequilibre</h2>
+<div class="duo" style="display:grid;gap:16px;grid-template-columns:minmax(0,1fr)"><div class="pic" data-entra="foto"><div class="pic" style="aspect-ratio:4/5;overflow:hidden"><img src="img/f4.jpg" style="object-fit:cover;width:100%;height:100%;object-position:50% 20%" alt="Head Spa" loading="lazy"></div></div>
+<p style="font-size:19px;max-width:560px">O Head Spa é o ritual de lavagem com massagem no couro cabeludo, em ambiente de luz baixa.</p></div></div></section>
+<div style="height:clamp(200px,32vw,420px);overflow:hidden"><img src="img/g2.jpg" alt="Frascos e vela" style="width:100%;height:100%;object-fit:cover" loading="lazy"></div>
+<section><div class="w"><p class="eye">Por dentro e por fora</p><h2>Galeria</h2><div class="gal"><div class="g g0"><img src="img/f0.jpg" style="object-position:30% 20%" alt="Studio AC" loading="lazy"></div><div class="g g1"><img src="img/f3.jpg" style="object-position:50% 60%" alt="Studio AC" loading="lazy"></div><div class="g g2"><img src="img/g3.jpg" style="object-position:50% 50%" alt="Studio AC" loading="lazy"></div><div class="g g3"><img src="img/f5.jpg" style="object-position:20% 50%" alt="Studio AC" loading="lazy"></div><div class="g g4"><img src="img/f1.jpg" style="object-position:30% 30%" alt="Studio AC" loading="lazy"></div><div class="g g5"><img src="img/f4.jpg" style="object-position:50% 75%" alt="Studio AC" loading="lazy"></div></div></div></section>
+<section class="dark"><div class="w"><p class="eye">No Google</p><h2>Quem deu 5 estrelas</h2><div class="deps"><blockquote class="dep"><p>Fui atendida muitoooo bem, não tenho palavras para agradecer o que fizeram no meu cabelo, são de lá me sentindo outra mulher mil vezes mais linda ♥️♥️ com certeza vou voltar sempre obrigada ☺️</p><cite>Adriana M., no Google</cite></blockquote><blockquote class="dep"><p>Sou cliente há 10 anos e só tenho elogios e gratidão por essas meninas maravilhosas! ❤️ O atendimento é sempre impecável, com paciência e cuidado. Elas fazem a gente se sentir acolhida em cada visita. Durante todos esses anos, sempre fui muito bem atendida e saio de lá feliz e satisfeita. Recomendo de olhos fechados! 🥰❤️</p><cite>Bruna R., no Google</cite></blockquote><blockquote class="dep"><p>As meninas foram super educadas, atenciosas e profissionais. A Vitória que cuidou do meu penteado, cheguei com o pedido de manter a curvatura natural do meu cabelo e a referência de penteado, e ela foi extremamente paciente e cuidadosa com a fitagem, difusor e depois com o penteado em si, que eu amei! Obrigada ❤️</p><cite>Marina G., no Google</cite></blockquote><blockquote class="dep"><p>Sou cliente há um tempo e sempre fui muito bem recebida pelas meninas. Elas são atenciosas, caprichosas e já me salvaram várias vezes quando precisei de um horário de última hora, sem nunca deixar a desejar no resultado.
+
+Meu cabelo sempre sai do jeito que eu quero. Recomendo demais!✨</p><cite>lais a., no Google</cite></blockquote></div></div></section>
+<section><div class="w pedido-wrap"><div><p class="eye">Marque o seu horário</p><h2>Escolha e a gente combina</h2><p>Marque o que você quer e o texto do WhatsApp já sai pronto. Valores e horários livres a gente passa na conversa.</p></div>
+<form data-pedido="5519998301586" data-oi="Oi, Studio AC! Vim pelo site e quero" data-verbo="marcar" data-vazio="marcar um horário" data-fim="Quais horários têm disponíveis?"><fieldset><legend>O que você quer fazer?</legend>
+<label><input type="checkbox" value="Head Spa">Head Spa</label><label><input type="checkbox" value="tratamento capilar">Tratamento capilar</label><label><input type="checkbox" value="massagem corporal">Massagem corporal</label><label><input type="checkbox" value="penteado">Penteado</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Dia preferido, ocasião">
+<p data-msg aria-live="polite">Oi, Studio AC! Vim pelo site e quero marcar um horário.</p>
+<a data-btn data-envia class="btn" href="https://wa.me/5519998301586" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="faq" style="background:var(--areia);color:var(--tx)"><div class="w"><p class="eye">Dúvidas</p><h2>Antes de marcar</h2>
+<details><summary>Como marco um horário?</summary><p>Pelo WhatsApp (19) 99830-1586. Use o formulário acima e a mensagem sai pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa no WhatsApp, conforme o que você quer fazer.</p></details>
+<details><summary>Onde fica?</summary><p>Av. Mogi Mirim, 210, Shopping Boulevard, Centro, Mogi Guaçu.</p></details>
+<details><summary>Qual o horário de atendimento?</summary><p>De terça a sexta, das 10h às 22h. Sábado, das 8h às 22h. Domingo, das 14h às 20h, e segunda, das 13h às 22h.</p></details>
+<details><summary>Dá para encaixe de última hora?</summary><p>Uma cliente conta nas avaliações que já foi atendida de última hora. Pergunte no WhatsApp se há vaga.</p></details></div></section>
+<section class="end"><div class="w cols"><div><p class="eye">Horário e endereço</p><h2>Venha nos visitar</h2><address>Av. Mogi Mirim, 210<br>Shopping Boulevard, Centro<br>Mogi Guaçu - SP, 13844-110</address><a data-btn class="btn" href="https://wa.me/5519998301586?text=Oi%2C%20Studio%20AC%21%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Chamar no WhatsApp</a></div><ul><li><span>Segunda-feira</span><b>13:00 – 22:00</b></li><li><span>Terça-feira</span><b>10:00 – 22:00</b></li><li><span>Quarta-feira</span><b>10:00 – 22:00</b></li><li><span>Quinta-feira</span><b>10:00 – 22:00</b></li><li><span>Sexta-feira</span><b>10:00 – 22:00</b></li><li><span>Sábado</span><b>08:00 – 22:00</b></li><li><span>Domingo</span><b>14:00 – 20:00</b></li></ul></div></section>
+<footer>Studio AC by Anne Campos · Mogi Guaçu-SP · @studioac.annecampos</footer>
+<div class="fixo" id="fixo"><a data-btn class="btn" href="https://wa.me/5519998301586?text=Oi%2C%20Studio%20AC%21%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Marcar pelo WhatsApp</a></div>
+<script>addEventListener('scroll',()=>document.getElementById('fixo').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script><!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
